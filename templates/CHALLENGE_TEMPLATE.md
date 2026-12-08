@@ -21,7 +21,7 @@
 
 ## Constraints
 
-- [Tools, techniques, or restrictions relevant to this challenge.]
+- [Tools, techniques, or restrictions relevant to the challenge.]
 - Do not use concepts that have not been introduced unless the brief explicitly permits them.
 
 ## Deliverables
@@ -30,7 +30,7 @@
 
 ## Submission instructions
 
-Submit your work in `submissions/WDXXX/`. Follow any naming and reflection instructions given here.
+Submit your work in `submissions/WDXXX/` and follow the deliverables and naming rules stated in this brief. A reflection is not required unless explicitly listed.
 
 ## Review focus
 
