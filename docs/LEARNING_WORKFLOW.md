@@ -6,7 +6,7 @@ This document defines how the Web Development Mastery Journey is run. The [ROADM
 
 1. **Challenge release:** A brief is added under `challenges/` with its ID, deadline, concepts, requirements, and submission instructions.
 2. **Independent attempt:** Work through the task yourself before seeking a solution. Use official documentation and your own notes when appropriate.
-3. **Submission:** Add your work under `submissions/<CHALLENGE-ID>/`. Include a concise `review.md` or reflection when requested by the challenge.
+3. **Submission:** Add your required work under `submissions/<CHALLENGE-ID>/`. Follow the deliverables listed in that challenge. A reflection is not required unless a challenge explicitly asks for one.
 4. **Review:** The reviewer checks correctness, understanding, code quality, accessibility, responsiveness, usability, and any other criteria relevant to the task.
 5. **Corrections:** Address feedback and record meaningful changes. A challenge is not considered complete merely because files were submitted.
 6. **Progress update:** Update the progress tracker after review and correction.
