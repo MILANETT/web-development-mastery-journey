@@ -1,7 +1,13 @@
 # Challenges
 
-This directory will contain weekly challenge briefs and cumulative boss battles.
+This directory contains weekly challenge briefs and cumulative boss battles.
 
-**No challenges have been added yet, as requested.**
+## Current releases
 
-When a challenge is introduced, use the naming convention `WD001.md`, `WD002.md`, and so on. Each brief should follow [the challenge template](../templates/CHALLENGE_TEMPLATE.md) and include concepts covered plus preparation topics for the next challenge.
+- [WD001 — The Web, Websites and Their Moving Parts](WD001.md) — reviewed; corrections requested.
+- [WD002 — What Happens Between the Browser and the Server?](WD002.md) — Week 2.
+- [UX001 — Understanding Users Before Designing](UX001.md) — Week 2.
+
+Use sequential IDs for each track. Development challenges use `WD`; UX challenges use `UX`; UI challenges use `UI`; Figma challenges use `FIG`.
+
+Each brief states its concepts, requirements, deliverables, review focus and preparation topics for the next challenge.
