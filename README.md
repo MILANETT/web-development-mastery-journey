@@ -11,13 +11,14 @@ A structured, mastery-led journey from web fundamentals to professional full-sta
 
 ## Learning rules
 
-- One weekly challenge, normally due Sunday.
+- One weekly challenge cycle, normally due Sunday; parallel UX and development tracks may run in the same week.
 - Every challenge states its current concepts and the next challenge's preparation topics.
 - Submit your own work for review; make corrections after feedback.
 - A cumulative boss battle is expected after approximately 4–6 regular challenges.
 - Progress depends on demonstrated understanding, not simply the calendar.
 - UI/UX and implementation are both part of the curriculum.
 - Do not skip prerequisites just to reach a new technology.
+- Reflections are not required unless a challenge explicitly requests one.
 
 ## Repository map
 
@@ -25,7 +26,7 @@ A structured, mastery-led journey from web fundamentals to professional full-sta
 |---|---|
 | `ROADMAP.md` | Master curriculum and technology decisions |
 | `docs/` | Learning process and repository conventions |
-| `challenges/` | Weekly challenge briefs (none have been created yet) |
+| `challenges/` | Weekly challenge briefs and cumulative boss battles |
 | `submissions/` | Your submitted work, organized by challenge |
 | `solutions/` | Reviewed/reference solutions, added after appropriate review |
 | `templates/` | Reusable challenge and review templates |
@@ -35,6 +36,6 @@ A structured, mastery-led journey from web fundamentals to professional full-sta
 
 ## Current status
 
-**Setup complete; learning challenges have not started.** No challenge briefs or challenge numbers have been added.
+**WD001 submitted and reviewed; corrections are required. WD002 and UX001 are released for Week 2.**
 
 See [progress/PROGRESS.md](progress/PROGRESS.md) for the live tracker.
