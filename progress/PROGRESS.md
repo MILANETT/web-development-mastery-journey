@@ -4,20 +4,21 @@
 
 ## Current position
 
-- **Journey status:** Setup complete; challenges not started
-- **Current phase:** Not started — Phase 0 (Web Fundamentals)
-- **Current challenge:** None
-- **Next scheduled deadline:** Not set
-- **Last review:** None
+- **Journey status:** In progress
+- **Current phase:** Phase 0 — Web Fundamentals; Phase 3 UX track has started in parallel
+- **Current development challenge:** WD001 corrections outstanding; WD002 released
+- **Current UX challenge:** UX001 released
+- **Next deadline:** Sunday, 13 December 2026 at 8:00 PM EAT
+- **Last review:** WD001 — 8 December 2026; corrections requested
 
 ## Phase tracker
 
 | Phase | Subject | Status | Notes |
 |---:|---|---|---|
-| 0 | Web Fundamentals | Not started | |
+| 0 | Web Fundamentals | In progress | WD001 reviewed; corrections outstanding. WD002 released. |
 | 1 | HTML5 | Not started | |
 | 2 | CSS3 | Not started | |
-| 3 | UI/UX Design | Not started | Runs alongside frontend |
+| 3 | UI/UX Design | In progress | UX001 released; runs alongside frontend. |
 | 4 | JavaScript | Not started | |
 | 5 | React | Not started | |
 | 6 | TypeScript | Not started | |
@@ -41,31 +42,34 @@
 
 ## Challenge log
 
-No challenges have been created yet.
-
 | Challenge | Date released | Deadline | Review status | Corrections status | Notes |
 |---|---|---|---|---|---|
+| WD001 | 4 Dec 2026 | 8 Nov 2026 (original brief) | Reviewed | Required | Correct the website definition, request journey, frontend/backend example, static/dynamic distinction and W3Schools analysis. |
+| WD002 | 8 Dec 2026 | 13 Dec 2026 | Released | Not submitted | Browser, client-server, rendering and request-response lifecycle. |
+| UX001 | 8 Dec 2026 | 13 Dec 2026 | Released | Not submitted | UX foundations, users, needs, pain points and problem definition. |
 
 ## Boss battle log
 
-No boss battles have been created yet.
-
 | Boss battle | Covers | Review outcome | Follow-up |
 |---|---|---|---|
+| None yet | | | |
 
 ## Phase project log
 
-No phase projects have been started yet.
-
 | Phase | Project | Status | Review / outcome |
 |---|---|---|---|
+| None yet | | | |
 
 ## Skills needing reinforcement
 
-Add a topic here when a review identifies a gap. Remove or mark it resolved only after the understanding is demonstrated.
-
-- None recorded yet.
+- Static vs dynamic websites.
+- Website, webpage, domain and URL distinctions.
+- High-level browser/server interaction.
+- Concrete frontend/backend responsibilities and collaboration.
 
 ## Update history
 
 - Repository initialized with roadmap and learning workflow.
+- WD001 submitted and reviewed on 8 December 2026; corrections requested.
+- Week 2 challenges WD002 and UX001 released for 13 December 2026.
+- Reflection files removed from the standard challenge submission requirements.
