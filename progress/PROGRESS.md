@@ -5,18 +5,20 @@
 ## Current position
 
 - **Journey status:** In progress
-- **Current phase:** Phase 0 — Web Fundamentals; Phase 3 UX track has started in parallel
-- **Current development challenge:** WD001 corrections outstanding; WD002 released
+- **Current development phase:** Phase 0 — Web Fundamentals
+- **Parallel design track:** Phase 3 UX
+- **Current development challenges:** WD001 corrections outstanding; WD002 and WD003 released
 - **Current UX challenge:** UX001 released
-- **Next deadline:** Sunday, 13 December 2026 at 8:00 PM EAT
+- **Next deadline:** Sunday, 20 December 2026 at 8:00 PM EAT
+- **Final Phase 0 challenge deadline:** Sunday, 27 December 2026 at 8:00 PM EAT
 - **Last review:** WD001 — 8 December 2026; corrections requested
 
 ## Phase tracker
 
 | Phase | Subject | Status | Notes |
 |---:|---|---|---|
-| 0 | Web Fundamentals | In progress | WD001 reviewed; corrections outstanding. WD002 released. |
-| 1 | HTML5 | Not started | |
+| 0 | Web Fundamentals | In progress | WD001 corrections outstanding; WD002 and WD003 released. |
+| 1 | HTML5 | Not started | Begins after Phase 0 review and corrections. |
 | 2 | CSS3 | Not started | |
 | 3 | UI/UX Design | In progress | UX001 released; runs alongside frontend. |
 | 4 | JavaScript | Not started | |
@@ -42,11 +44,12 @@
 
 ## Challenge log
 
-| Challenge | Date released | Deadline | Review status | Corrections status | Notes |
-|---|---|---|---|---|---|
-| WD001 | 4 Dec 2026 | 8 Nov 2026 (original brief) | Reviewed | Required | Correct the website definition, request journey, frontend/backend example, static/dynamic distinction and W3Schools analysis. |
-| WD002 | 8 Dec 2026 | 13 Dec 2026 | Released | Not submitted | Browser, client-server, rendering and request-response lifecycle. |
-| UX001 | 8 Dec 2026 | 13 Dec 2026 | Released | Not submitted | UX foundations, users, needs, pain points and problem definition. |
+| Challenge | Deadline | Review status | Corrections status | Notes |
+|---|---|---|---|---|
+| WD001 | Original date passed; corrections remain active | Reviewed | Required | Refine website definition, request journey, frontend/backend example, static/dynamic distinction and W3Schools analysis. |
+| WD002 | 20 Dec 2026, 8:00 PM EAT | Released | Not submitted | Client-server, browser engines, rendering and request-response lifecycle. |
+| UX001 | 20 Dec 2026, 8:00 PM EAT | Released | Not submitted | UX foundations, user goals, needs, pain points and problem definition. |
+| WD003 | 27 Dec 2026, 8:00 PM EAT | Released | Not submitted | HTTP/HTTPS, URLs, DNS, hosting, web standards and DevTools. |
 
 ## Boss battle log
 
@@ -71,5 +74,6 @@
 
 - Repository initialized with roadmap and learning workflow.
 - WD001 submitted and reviewed on 8 December 2026; corrections requested.
-- Week 2 challenges WD002 and UX001 released for 13 December 2026.
-- Reflection files removed from the standard challenge submission requirements.
+- WD002 and UX001 deadlines aligned to Sunday, 20 December 2026 at 8:00 PM EAT.
+- WD003 released as the final Phase 0 challenge for Sunday, 27 December 2026 at 8:00 PM EAT.
+- Reflection files removed from standard challenge submission requirements.
