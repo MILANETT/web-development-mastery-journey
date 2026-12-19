@@ -5,8 +5,9 @@ This directory contains weekly challenge briefs and cumulative boss battles.
 ## Current releases
 
 - [WD001 — The Web, Websites and Their Moving Parts](WD001.md) — reviewed; corrections requested.
-- [WD002 — What Happens Between the Browser and the Server?](WD002.md) — Week 2.
-- [UX001 — Understanding Users Before Designing](UX001.md) — Week 2.
+- [WD002 — What Happens Between the Browser and the Server?](WD002.md) — Week 2; due 20 December 2026.
+- [WD003 — The Address, the Connection and the Tools Behind the Web](WD003.md) — final Phase 0 challenge; due 27 December 2026.
+- [UX001 — Understanding Users Before Designing](UX001.md) — Week 2 UX track; due 20 December 2026.
 
 Use sequential IDs for each track. Development challenges use `WD`; UX challenges use `UX`; UI challenges use `UI`; Figma challenges use `FIG`.
 
