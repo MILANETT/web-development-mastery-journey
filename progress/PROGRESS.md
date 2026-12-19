@@ -8,9 +8,9 @@
 - **Current development phase:** Phase 0 — Web Fundamentals
 - **Parallel design track:** Phase 3 UX
 - **Current development challenges:** WD001 corrections outstanding; WD002 and WD003 released
-- **Current UX challenge:** UX001 released
+- **Current UX challenges:** UX001 and UX002 released
 - **Next deadline:** Sunday, 20 December 2026 at 8:00 PM EAT
-- **Final Phase 0 challenge deadline:** Sunday, 27 December 2026 at 8:00 PM EAT
+- **Final Phase 0 development and UX challenge deadline:** Sunday, 27 December 2026 at 8:00 PM EAT
 - **Last review:** WD001 — 8 December 2026; corrections requested
 
 ## Phase tracker
@@ -20,7 +20,7 @@
 | 0 | Web Fundamentals | In progress | WD001 corrections outstanding; WD002 and WD003 released. |
 | 1 | HTML5 | Not started | Begins after Phase 0 review and corrections. |
 | 2 | CSS3 | Not started | |
-| 3 | UI/UX Design | In progress | UX001 released; runs alongside frontend. |
+| 3 | UI/UX Design | In progress | UX001 and UX002 released; UX runs alongside frontend development. |
 | 4 | JavaScript | Not started | |
 | 5 | React | Not started | |
 | 6 | TypeScript | Not started | |
@@ -50,6 +50,7 @@
 | WD002 | 20 Dec 2026, 8:00 PM EAT | Released | Not submitted | Client-server, browser engines, rendering and request-response lifecycle. |
 | UX001 | 20 Dec 2026, 8:00 PM EAT | Released | Not submitted | UX foundations, user goals, needs, pain points and problem definition. |
 | WD003 | 27 Dec 2026, 8:00 PM EAT | Released | Not submitted | HTTP/HTTPS, URLs, DNS, hosting, web standards and DevTools. |
+| UX002 | 27 Dec 2026, 8:00 PM EAT | Released | Not submitted | User research, interviews, surveys, proto-personas, user journeys and synthesis. |
 
 ## Boss battle log
 
@@ -75,5 +76,6 @@
 - Repository initialized with roadmap and learning workflow.
 - WD001 submitted and reviewed on 8 December 2026; corrections requested.
 - WD002 and UX001 deadlines aligned to Sunday, 20 December 2026 at 8:00 PM EAT.
-- WD003 released as the final Phase 0 challenge for Sunday, 27 December 2026 at 8:00 PM EAT.
+- WD003 released as the final Phase 0 development challenge for Sunday, 27 December 2026 at 8:00 PM EAT.
+- UX002 released to accompany the final Phase 0 development cycle, also due Sunday, 27 December 2026 at 8:00 PM EAT.
 - Reflection files removed from standard challenge submission requirements.
