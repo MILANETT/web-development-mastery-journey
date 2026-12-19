@@ -36,6 +36,6 @@ A structured, mastery-led journey from web fundamentals to professional full-sta
 
 ## Current status
 
-**WD001 submitted and reviewed; corrections are required. WD002 and UX001 are released for Week 2.**
+**WD001 corrections outstanding. WD002, UX001 and WD003 are released. WD003 is the final regular challenge in Phase 0.**
 
 See [progress/PROGRESS.md](progress/PROGRESS.md) for the live tracker.
