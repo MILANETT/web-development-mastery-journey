@@ -36,6 +36,6 @@ A structured, mastery-led journey from web fundamentals to professional full-sta
 
 ## Current status
 
-**WD001 corrections outstanding. WD002, UX001 and WD003 are released. WD003 is the final regular challenge in Phase 0.**
+**WD001 corrections outstanding. WD002 and UX001 are due 20 December 2026; WD003 and UX002 are due 27 December 2026. WD003 is the final regular development challenge in Phase 0.**
 
 See [progress/PROGRESS.md](progress/PROGRESS.md) for the live tracker.
