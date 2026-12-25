@@ -5,9 +5,10 @@ A structured, mastery-led journey from web fundamentals to professional full-sta
 ## Start here
 
 1. Read the [master roadmap](ROADMAP.md).
-2. Review the [learning workflow](docs/LEARNING_WORKFLOW.md).
-3. Check [progress tracking](progress/PROGRESS.md).
-4. Use the templates when challenges and projects are introduced.
+2. Use the [detailed curriculum order and maintenance guide](docs/ROADMAP_ORDER.md) when planning or maintaining challenge sequence.
+3. Review the [learning workflow](docs/LEARNING_WORKFLOW.md).
+4. Check [progress tracking](progress/PROGRESS.md).
+5. Use the templates when challenges and projects are introduced.
 
 ## Learning rules
 
@@ -24,7 +25,8 @@ A structured, mastery-led journey from web fundamentals to professional full-sta
 
 | Path | Purpose |
 |---|---|
-| `ROADMAP.md` | Master curriculum and technology decisions |
+| `ROADMAP.md` | Master curriculum overview and technology decisions |
+| `docs/ROADMAP_ORDER.md` | Detailed topic sequence, challenge ordering, and maintenance rules |
 | `docs/` | Learning process and repository conventions |
 | `challenges/` | Weekly challenge briefs and cumulative boss battles |
 | `submissions/` | Your submitted work, organized by challenge |
