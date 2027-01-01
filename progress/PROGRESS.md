@@ -10,7 +10,7 @@
 - **Current development challenges:** WD001 corrections outstanding; WD002 and WD003 released, not yet submitted
 - **Current UX challenges:** UX001–UX004 released; not yet submitted
 - **Next learning cycle:** WD001 corrections + UX001
-- **Next deadline:** Sunday, 27 December 2026 at 8:00 PM EAT
+- **Next deadline:** Sunday, 3 January 2027 at 8:00 PM EAT
 - **Last review:** WD001 — 8 December 2026; corrections requested
 
 ## Phase tracker
@@ -46,22 +46,22 @@
 
 | Cycle | Challenges | Deadline | Status |
 |---|---|---|---|
-| 1 | WD001 corrections + UX001 | 27 Dec 2026, 8:00 PM EAT | Ready |
-| 2 | WD002 + UX002 | 3 Jan 2027, 8:00 PM EAT | Ready |
-| 3 | WD003 + UX003 | 10 Jan 2027, 8:00 PM EAT | Ready |
-| 4 | UX004 | 17 Jan 2027, 8:00 PM EAT | Ready |
+| 1 | WD001 corrections + UX001 | 3 Jan 2027, 8:00 PM EAT | Ready |
+| 2 | WD002 + UX002 | 10 Jan 2027, 8:00 PM EAT | Ready |
+| 3 | WD003 + UX003 | 17 Jan 2027, 8:00 PM EAT | Ready |
+| 4 | UX004 | 24 Jan 2027, 8:00 PM EAT | Ready |
 
 ## Challenge log
 
 | Challenge | Deadline | Review status | Corrections status | Notes |
 |---|---|---|---|---|
 | WD001 | First attempt reviewed; correction cycle 1 | Reviewed | Required | Refine website definition, request journey, frontend/backend example, static/dynamic distinction and W3Schools analysis. |
-| UX001 | 27 Dec 2026, 8:00 PM EAT | Released | Not submitted | UX foundations, user goals, needs, pain points and problem definition. |
-| WD002 | 3 Jan 2027, 8:00 PM EAT | Released | Not submitted | Client-server, browser engines, rendering and request-response lifecycle. |
-| UX002 | 3 Jan 2027, 8:00 PM EAT | Released | Not submitted | User research, interviews, surveys, proto-personas, user journeys and synthesis. |
-| WD003 | 10 Jan 2027, 8:00 PM EAT | Released | Not submitted | HTTP/HTTPS, URLs, DNS, hosting, web standards and DevTools. |
-| UX003 | 10 Jan 2027, 8:00 PM EAT | Released | Not submitted | Information architecture, sitemap, navigation, task flows and wireframes. |
-| UX004 | 17 Jan 2027, 8:00 PM EAT | Released | Not submitted | Interaction design, usability heuristics, testing, accessibility and iteration. |
+| UX001 | 3 Jan 2027, 8:00 PM EAT | Released | Not submitted | UX foundations, user goals, needs, pain points and problem definition. |
+| WD002 | 10 Jan 2027, 8:00 PM EAT | Released | Not submitted | Client-server, browser engines, rendering and request-response lifecycle. |
+| UX002 | 10 Jan 2027, 8:00 PM EAT | Released | Not submitted | User research, interviews, surveys, proto-personas, user journeys and synthesis. |
+| WD003 | 17 Jan 2027, 8:00 PM EAT | Released | Not submitted | HTTP/HTTPS, URLs, DNS, hosting, web standards and DevTools. |
+| UX003 | 17 Jan 2027, 8:00 PM EAT | Released | Not submitted | Information architecture, sitemap, navigation, task flows and wireframes. |
+| UX004 | 24 Jan 2027, 8:00 PM EAT | Released | Not submitted | Interaction design, usability heuristics, testing, accessibility and iteration. |
 
 ## Boss battle log
 
@@ -86,7 +86,7 @@
 
 - Repository initialized with roadmap and learning workflow.
 - WD001 submitted and reviewed on 8 December 2026; corrections requested.
-- Completed the theoretical WD set (WD001–WD003) and UX foundations set (UX001–UX004) before beginning the paired learning cycles.
+- Prepared the complete theoretical WD set (WD001–WD003) and UX foundations set (UX001–UX004) before beginning the paired learning cycles.
 - Added UX003 (information architecture and wireframing) and UX004 (usability, accessibility and evaluation).
-- Aligned the theory challenges into four Sunday submission cycles, beginning 27 December 2026.
+- Aligned the theory challenges into four Sunday submission cycles beginning 3 January 2027.
 - Reflection files are not part of standard challenge submissions.
