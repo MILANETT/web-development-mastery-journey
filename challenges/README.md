@@ -8,10 +8,10 @@ The WD and UX theory challenges are prepared before the learning cycle begins. W
 
 | Learning cycle | Web Development | User Experience | Deadline |
 |---|---|---|---|
-| 1 | [WD001 — The Web, Websites and Their Moving Parts](WD001.md) — corrections outstanding | [UX001 — Understanding Users Before Designing](UX001.md) | Sunday, 27 December 2026 |
+| 1 | [WD001 — The Web, Websites and Their Moving Parts](WD001.md) — corrections outstanding | [UX001 — Understanding Users Before Designing](UX001.md) | Sunday, 10 January 2027 |
 | 2 | [WD002 — What Happens Between the Browser and the Server?](WD002.md) | [UX002 — Finding Out What Users Actually Need](UX002.md) | Sunday, 3 January 2027 |
-| 3 | [WD003 — The Address, the Connection and the Tools Behind the Web](WD003.md) | [UX003 — Organising Content and Designing the Structure](UX003.md) | Sunday, 10 January 2027 |
-| 4 | — | [UX004 — Making the Experience Usable and Inclusive](UX004.md) | Sunday, 17 January 2027 |
+| 3 | [WD003 — The Address, the Connection and the Tools Behind the Web](WD003.md) | [UX003 — Organising Content and Designing the Structure](UX003.md) | Sunday, 17 January 2027 |
+| 4 | — | [UX004 — Making the Experience Usable and Inclusive](UX004.md) | Sunday, 24 January 2027 |
 
 All deadlines are 8:00 PM EAT (UTC+3). The first cycle includes the outstanding WD001 corrections; it is not a new WD001 attempt.
 
